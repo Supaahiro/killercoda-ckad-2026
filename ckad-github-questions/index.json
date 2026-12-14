@@ -1,0 +1,34 @@
+{
+  "title": "CKAD Practice - 16 exam-style questions",
+  "description": "One question at a time: solve it in the terminal, press Check, and move on only when the cluster state is correct.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "intro-background.sh"
+    },
+    "steps": [
+      { "title": "Q1 - Secret from hardcoded env vars", "text": "step01/text.md", "background": "step01/background.sh", "verify": "step01/verify.sh" },
+      { "title": "Q2 - CronJob", "text": "step02/text.md", "background": "step02/background.sh", "verify": "step02/verify.sh" },
+      { "title": "Q3 - ServiceAccount, Role, RoleBinding", "text": "step03/text.md", "background": "step03/background.sh", "verify": "step03/verify.sh" },
+      { "title": "Q4 - Pod with the wrong ServiceAccount", "text": "step04/text.md", "background": "step04/background.sh", "verify": "step04/verify.sh" },
+      { "title": "Q5 - Build an image and save a tarball", "text": "step05/text.md", "background": "step05/background.sh", "verify": "step05/verify.sh" },
+      { "title": "Q6 - Canary deployment", "text": "step06/text.md", "background": "step06/background.sh", "verify": "step06/verify.sh" },
+      { "title": "Q7 - NetworkPolicy and pod labels", "text": "step07/text.md", "background": "step07/background.sh", "verify": "step07/verify.sh" },
+      { "title": "Q8 - Broken Deployment YAML", "text": "step08/text.md", "background": "step08/background.sh", "verify": "step08/verify.sh" },
+      { "title": "Q9 - Rolling update and rollback", "text": "step09/text.md", "background": "step09/background.sh", "verify": "step09/verify.sh" },
+      { "title": "Q10 - Readiness probe", "text": "step10/text.md", "background": "step10/background.sh", "verify": "step10/verify.sh" },
+      { "title": "Q11 - Security context", "text": "step11/text.md", "background": "step11/background.sh", "verify": "step11/verify.sh" },
+      { "title": "Q12 - Fix a Service selector", "text": "step12/text.md", "background": "step12/background.sh", "verify": "step12/verify.sh" },
+      { "title": "Q13 - NodePort Service", "text": "step13/text.md", "background": "step13/background.sh", "verify": "step13/verify.sh" },
+      { "title": "Q14 - Ingress", "text": "step14/text.md", "background": "step14/background.sh", "verify": "step14/verify.sh" },
+      { "title": "Q15 - Fix an Ingress pathType", "text": "step15/text.md", "background": "step15/background.sh", "verify": "step15/verify.sh" },
+      { "title": "Q16 - Requests and limits under a quota", "text": "step16/text.md", "background": "step16/background.sh", "verify": "step16/verify.sh" }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}
